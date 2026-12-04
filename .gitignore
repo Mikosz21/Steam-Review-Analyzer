@@ -1,0 +1,13 @@
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+.env
+data/*
+!data/sample_dataset.parquet
+models/
+reports/
+reports/
+!data/steam.db
