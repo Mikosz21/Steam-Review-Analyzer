@@ -38,6 +38,8 @@ def clean_data(data: pd.DataFrame) -> pd.DataFrame:
 
     df = df.drop(columns=["text_len", "text_lower", "text_language", "text_alphanumeric_ratio"])
 
+    df = df.reset_index(drop=True)
+
     return df
 
 
