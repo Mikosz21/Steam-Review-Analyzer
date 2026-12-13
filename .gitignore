@@ -231,3 +231,5 @@ data/*
 models/
 reports/
 !data/steam.db
+
+!data_labels/

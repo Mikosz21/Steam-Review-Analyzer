@@ -1,3 +1,5 @@
+import os
+
 from sklearn.model_selection import train_test_split
 
 from reviewradar.processing import process_data
@@ -13,4 +15,5 @@ data_sample, _ = train_test_split(data, train_size=200, stratify=data["app_id"],
 
 data_sample = data_sample.drop(columns=["app_id", "game", "genre", "voted_up", "created_at", "split"])
 
-data_sample.to_json("../data/data_sample.json", orient="records", indent=2)
+if not os.path.exists("../data_labels/data_sample.json"):
+    data_sample.to_json("../data_labels/data_sample.json", orient="records", indent=2)
