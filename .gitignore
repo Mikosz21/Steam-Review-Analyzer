@@ -233,3 +233,5 @@ reports/
 !data/steam.db
 
 !data_labels/
+
+.venv-gpu/
